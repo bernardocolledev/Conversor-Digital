@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor Digital</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/tom-select@2.7.0/dist/css/tom-select.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="titulo">
+        <h1>Conversor Digital</h1>
+    </div>
+
+    <div class="container">
+
+    <div class="indicacao">
+
+    <h1>Selecione Sua Moeda</h1>
+    <h2>E Insira Seu Valor</h2>
+
+    </div>
+
+    <label for="moeda-entrada">Moeda de Entrada</label>
+
+        <select id="moeda-entrada">
+
+            <option value="">Carregando moedas...</option>
+
+        </select>
+
+    <label for="moeda-saida">Moeda de Saida</label>
+
+        <select id="moeda-saida">
+
+            <option value="">Carregando Moedas...</option>
+
+        </select>
+
+    <input type="number" id="valor" placeholder="Digite um Valor">
+
+    <button id="converter">Converter</button>
+
+    <div id="results" class="resultado">
+        <div class="linha-resultado">
+            <span class="rotulo">VALOR ORIGINAL</span>
+            <p id="valor-original"></p>
+        </div>
+
+        <div class="linha-resultado">
+            <span class="rotulo">VALOR CONVERTIDO</span>
+            <p id="valor-convertido"></p>
+        </div>
+    </div>
+
+    </div>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/tom-select@2.7.0/dist/js/tom-select.complete.min.js"></script>
+<script src="script.js" defer></script>
+
+</html>
